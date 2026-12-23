@@ -1,0 +1,21 @@
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# File sementara
+*.tmp
+*.log
+*.bak
+
+# Rahasia lokal jangan pernah masuk repo
+.env
+.env.*
+*.pem
+*.key
+credentials.json
