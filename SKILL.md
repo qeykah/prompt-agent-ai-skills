@@ -99,3 +99,13 @@ Setiap laporan akhir memuat:
 6. Langkah berikutnya yang paling masuk akal.
 
 Tulis ringkas, jelas, dan tanpa melebih-lebihkan.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah template prompt memilih library animasi secara tepat.
+Urutan pilihan awalnya adalah sesuai target prompt dan jangan menyebut semua library sekaligus tanpa alasan.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Prompt wajib menyebut batas lisensi dan larangan menyalin kode contoh asing. Agent harus menjelaskan alasan pilihan library sebelum menulis kode.
